@@ -37,3 +37,14 @@ button.addEventListener('click', (event) => {
 
     window.location.href = './login.html';
 });
+
+const checkbox = document.querySelector('#checkbox-recovery');
+
+checkbox.addEventListener('change',()=>{
+    const type = new_password.getAttribute('type');
+
+    if (type==='password'){
+        new_password.setAttribute('type','text');
+    }
+})
+
